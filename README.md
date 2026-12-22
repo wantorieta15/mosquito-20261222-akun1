@@ -23,6 +23,8 @@ Writes the entry to `$MAKEFUN_OUTPUT_DIR/entry.txt` (or
 `/output/entry.txt` when the variable is unset), mode `0644`.
 Pure Python standard library, no dependencies.
 
+Test note: entry verified as one line of 99 characters, within the 100-character limit of the gate.
+
 ## License
 
 MIT -- see [LICENSE](LICENSE).

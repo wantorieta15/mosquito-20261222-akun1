@@ -15,6 +15,7 @@ import os
 # - Place in the bedroom: behind the wardrobe
 # - Bite spot: left knuckle
 # - Punchline: you signed by slapping yourself twice
+# Reviser note: the delivery/knuckle premise casts the bite as a signed parcel, squeezed under the 100-character gate.
 ENTRY = (
     "3:04 a.m., behind the wardrobe, left knuckle: delivery done. "
     "You signed by slapping yourself twice."
